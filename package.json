@@ -1,0 +1,36 @@
+{
+  "name": "lightbulb",
+  "version": "1.0.0",
+  "description": "The web-component for switching theme on your website",
+  "main": "src/main.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test:watch": "vitest watch",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keztheslayer/lightbulb.git"
+  },
+  "keywords": [
+    "theme-switcher",
+    "web-component",
+    "light-dark-theme"
+  ],
+  "author": "Ernest Gilyazov",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/keztheslayer/lightbulb/issues"
+  },
+  "homepage": "https://github.com/keztheslayer/lightbulb#readme",
+  "engines": {
+    "node": ">=24.11.1"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.1.2"
+  }
+}
