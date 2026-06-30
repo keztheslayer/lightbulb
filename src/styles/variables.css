@@ -1,0 +1,45 @@
+:root {
+    /* Backgrounds */
+    --bg-primary: #F4EFEA;      /* тёплый кремовый */
+    --bg-secondary: #E7DFD6;    /* чуть глубже */
+    --bg-elevated: #FFFFFF;     /* карточки */
+
+    /* Text */
+    --text-primary: #2E2A26;    /* мягкий почти-чёрный */
+    --text-secondary: #6B625A;  /* приглушённый серо-коричневый */
+    --text-muted: #9C9288;
+
+    /* Accent */
+    --accent: #C26D3D;          /* терракота */
+    --accent-hover: #A85C31;
+
+    /* Links */
+    --link: #3F6B5B;            /* оливково-зелёный */
+    --link-hover: #2F5245;
+
+    /* Borders */
+    --border: #D6CDC3;
+}
+
+:root[data-theme="dark"] {
+    /* Backgrounds */
+    --bg-primary: #1F1A17;      /* тёмный коричнево-чёрный */
+    --bg-secondary: #2A2420;    /* чуть светлее */
+    --bg-elevated: #332C27;     /* карточки */
+
+    /* Text */
+    --text-primary: #EDE6DF;    /* тёплый почти-белый */
+    --text-secondary: #B7ADA4;
+    --text-muted: #8A8077;
+
+    /* Accent */
+    --accent: #D68A5C;          /* более светлая терракота */
+    --accent-hover: #E09A70;
+
+    /* Links */
+    --link: #7FAE9F;            /* мягкий десатурированный зелёный */
+    --link-hover: #9FC4B7;
+
+    /* Borders */
+    --border: #3F3833;
+}

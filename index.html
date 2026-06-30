@@ -4,9 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lightbulb web-component</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
 </head>
 <body>
     <h1>Lightbulb!</h1>
+    <fieldset>
+        <legend>Theme</legend>
+        <input type="radio" name="theme" id="theme-light" value="manual-light" data-theme-toggler>
+        <label for="theme-light">Light</label>
+        <input type="radio" name="theme" id="theme-dark" value="manual-dark" data-theme-toggler>
+        <label for="theme-dark">Dark</label>
+        <input type="radio" name="theme" id="theme-system" value="system" data-theme-toggler>
+        <label for="theme-system">System</label>
+    </fieldset>
     <script type="module" src="/src/main.ts"></script>
 </body>
 </html>
